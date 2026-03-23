@@ -24,5 +24,6 @@
     <string name="manual_install">手动安装（通知栏提醒后手动安装）</string>
     <string name="background_color">背景颜色</string>
     <string name="sky_blue">晴空蓝</string>
+    <string name="notification_download_complete">下载完成</string>
     <string name="sakura_pink">樱花粉</string>
 </resources>

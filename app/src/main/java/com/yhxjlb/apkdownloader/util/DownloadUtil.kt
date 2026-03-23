@@ -93,7 +93,7 @@ object DownloadUtil {
     private fun showDownloadCompleteNotification(context: Context, file: File, fileName: String) {
         val channelId = "download_complete"
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            val channel = NotificationChannel(channelId, "下载完成", NotificationManager.IMPORTANCE_DEFAULT)
+            val channel = NotificationChannel(channelId, context.getString(R.string.notification_download_complete), NotificationManager.IMPORTANCE_DEFAULT)
             val nm = context.getSystemService(NotificationManager::class.java)
             nm.createNotificationChannel(channel)
         }
@@ -115,7 +115,7 @@ object DownloadUtil {
         val pendingIntent = PendingIntent.getActivity(context, 0, intent, pendingFlags)
         val notification = NotificationCompat.Builder(context, channelId)
             .setSmallIcon(android.R.drawable.stat_sys_download_done)
-            .setContentTitle("下载完成")
+            .setContentTitle(context.getString(R.string.notification_download_complete))
             .setContentText(fileName)
             .setContentIntent(pendingIntent)
             .setAutoCancel(true)

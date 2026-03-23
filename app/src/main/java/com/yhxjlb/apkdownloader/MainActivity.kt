@@ -10,8 +10,6 @@ import com.yhxjlb.apkdownloader.util.AppPreferences
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
-    private val downloadFragment = DownloadFragment()
-    private val settingsFragment = SettingsFragment()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -21,27 +19,27 @@ class MainActivity : AppCompatActivity() {
         applyTheme()
 
         if (savedInstanceState == null) {
+            val dl = DownloadFragment()
+            val st = SettingsFragment()
             supportFragmentManager.beginTransaction()
-                .add(R.id.fragment_container, downloadFragment, "download")
-                .add(R.id.fragment_container, settingsFragment, "settings")
-                .hide(settingsFragment)
+                .add(R.id.fragment_container, dl, "download")
+                .add(R.id.fragment_container, st, "settings")
+                .hide(st)
                 .commit()
         }
 
         binding.bottomNav.setOnItemSelectedListener { item ->
+            val dl = supportFragmentManager.findFragmentByTag("download")
+                ?: return@setOnItemSelectedListener false
+            val st = supportFragmentManager.findFragmentByTag("settings")
+                ?: return@setOnItemSelectedListener false
             when (item.itemId) {
                 R.id.nav_download -> {
-                    supportFragmentManager.beginTransaction()
-                        .show(downloadFragment)
-                        .hide(settingsFragment)
-                        .commit()
+                    supportFragmentManager.beginTransaction().show(dl).hide(st).commit()
                     true
                 }
                 R.id.nav_settings -> {
-                    supportFragmentManager.beginTransaction()
-                        .hide(downloadFragment)
-                        .show(settingsFragment)
-                        .commit()
+                    supportFragmentManager.beginTransaction().hide(dl).show(st).commit()
                     true
                 }
                 else -> false
