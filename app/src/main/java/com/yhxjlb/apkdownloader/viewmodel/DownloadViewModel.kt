@@ -197,13 +197,13 @@ class DownloadViewModel(application: Application) : AndroidViewModel(application
     }
 
     sealed class LatencyResult {
-        object Testing : LatencyResult()
+        data object Testing : LatencyResult()
         data class Success(val ms: Long) : LatencyResult()
-        object Unavailable : LatencyResult()
+        data object Unavailable : LatencyResult()
     }
 
     sealed class DownloadState {
-        object FetchingRelease : DownloadState()
+        data object FetchingRelease : DownloadState()
         data class Downloading(val progress: Int) : DownloadState()
         data class Complete(val fileName: String) : DownloadState()
         data class Error(val message: String) : DownloadState()

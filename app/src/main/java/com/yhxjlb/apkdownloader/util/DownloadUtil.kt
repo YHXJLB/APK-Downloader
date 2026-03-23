@@ -94,7 +94,7 @@ object DownloadUtil {
         val channelId = "download_complete"
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(channelId, context.getString(R.string.notification_download_complete), NotificationManager.IMPORTANCE_DEFAULT)
-            val nm = context.getSystemService(NotificationManager::class.java)
+            val nm = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             nm.createNotificationChannel(channel)
         }
         val uri = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
