@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">APK下载器</string>
+    <string name="software">软件</string>
+    <string name="intro">简介</string>
+    <string name="cdn_nodes">加速节点</string>
+    <string name="latency">延迟</string>
+    <string name="download">下载</string>
+    <string name="settings">设置</string>
+    <string name="select_software">请选择软件</string>
+    <string name="select_software_hint">请先选择软件</string>
+    <string name="select_cdn_hint">请先选择加速节点</string>
+    <string name="testing_latency">测试中…</string>
+    <string name="unavailable">不可用</string>
+    <string name="fetching_release">获取版本信息…</string>
+    <string name="downloading">下载中…</string>
+    <string name="download_complete">下载完成：%s</string>
+    <string name="download_error">下载失败：%s</string>
+    <string name="download_method">下载方式</string>
+    <string name="system_download">系统下载</string>
+    <string name="in_app_download">应用内下载</string>
+    <string name="post_download_action">安装方式</string>
+    <string name="auto_install">自动安装（下载完成后自动调用安装器）</string>
+    <string name="manual_install">手动安装（通知栏提醒后手动安装）</string>
+    <string name="background_color">背景颜色</string>
+    <string name="sky_blue">晴空蓝</string>
+    <string name="sakura_pink">樱花粉</string>
+</resources>

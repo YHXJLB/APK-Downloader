@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="text_primary">#CC000000</color>
+    <color name="text_secondary">#99000000</color>
+    <color name="card_bg">#CCFFFFFF</color>
+    <color name="accent_blue">#FF4A90E2</color>
+    <color name="latency_good">#FF4CAF50</color>
+    <color name="latency_medium">#FFFFC107</color>
+    <color name="latency_bad">#FFF44336</color>
+    <color name="btn_enabled">#FF4CAF50</color>
+    <color name="btn_disabled">#FFB0BEC5</color>
+    <color name="sky_blue_start">#FFE0F0FF</color>
+    <color name="sky_blue_end">#FF87CEEB</color>
+    <color name="sakura_start">#FFFFE4E1</color>
+    <color name="sakura_end">#FFFFB7C5</color>
+</resources>
